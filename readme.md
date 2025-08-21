@@ -5,6 +5,6 @@ project/
 ├── db/
 │   └── phonebook_raw.csv
 │
-├── phonebook.py
+├── main.py
 └── phonebook.csv   # результат работы скрипта
 
